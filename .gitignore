@@ -1,22 +1,3 @@
 .DS_Store
-.env
-
-# Local and sensitive WordPress config
-wp-config.php
-phpinfo.php
-apache-sementes-v2.local.conf
-
-# Database dumps and backups
 *.sql
-*.zip
-wp-content/backup-migration-*/
-wp-content/backup-migration-config.php
-
-# WordPress transient and update artifacts
-wp-content/cache/
-wp-content/upgrade/
-wp-content/upgrade-temp-backup/
-
-# Logs
-*.log
-error_log
+wp-content/backup-migration-*/backups/*.zip

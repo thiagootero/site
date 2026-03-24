@@ -1,0 +1,221 @@
+[STEP] [2024-01-07 13:47:56] Looking for PHP CLI executable file.
+[INFO] [2024-01-07 13:47:57] PHP CLI Filename: php
+[INFO] [2024-01-07 13:47:57] PHP CLI Version: 7.4.33 (cli)
+[INFO] [2024-01-07 13:47:57] PHP CLI Memory limit: 512M/512M
+[INFO] [2024-01-07 13:47:57] PHP CLI Execution limit: 0/0
+[SUCCESS] [2024-01-07 13:47:57] We properly detected PHP CLI executable file.
+[WARN] [2024-01-07 13:48:00] Something went wrong in PHP CLI process, backup will be continued with legacy methods.
+[STEP] [2024-01-07 13:48:00] Initializing backup...
+[INFO] [2024-01-07 13:48:00] Backup & Migration version: 1.4.1
+[INFO] [2024-01-07 13:48:00] Site which will be backed up: https://sementesdovale.org/v2
+[INFO] [2024-01-07 13:48:00] PHP Version: 7.4.33
+[INFO] [2024-01-07 13:48:00] WP Version: 6.4.2
+[INFO] [2024-01-07 13:48:00] MySQL Version: 5.7.23
+[INFO] [2024-01-07 13:48:00] MySQL Max Length: 268435456
+[INFO] [2024-01-07 13:48:00] Web server: Apache
+[INFO] [2024-01-07 13:48:00] Max execution time (in seconds): 300
+[INFO] [2024-01-07 13:48:00] Memory limit (server): 256M
+[INFO] [2024-01-07 13:48:00] Memory limit (wp-config): 40M
+[INFO] [2024-01-07 13:48:00] Memory limit (wp-config admin): 256M
+[INFO] [2024-01-07 13:48:00] Max rows per query (this site): 2000
+[INFO] [2024-01-07 13:48:00] Checking if backup dir is writable...
+[INFO] [2024-01-07 13:48:00] Initializing custom error handler
+[SUCCESS] [2024-01-07 13:48:00] Yup it is writable...
+[STEP] [2024-01-07 13:48:00] Scanning files...
+[WARN] [2024-01-07 13:48:00] Removing file from backup (due to path rules): /home2/semen712/public_html/v2/wp-content/backup-migration-config.php
+[INFO] [2024-01-07 13:48:00] Total size of excluded files: 2101 bytes
+[VERBOSE] [2024-01-07 13:48:00] Total size of excluded files (bytes): 2101
+[STEP] [2024-01-07 13:48:00] Checking free space, reserving...
+[INFO] [2024-01-07 13:48:00] Requires at least 656076920 bytes. [625.68 MB]
+[INFO] [2024-01-07 13:48:00] Disk free space function is not disabled - using it...
+[INFO] [2024-01-07 13:48:00] Checking this path/partition: /home2/semen712/public_html/v2/wp-content/backup-migration-pU0Ih15zPk/backups
+[SUCCESS] [2024-01-07 13:48:00] There is 171,008.80 MB free. [167 GB]
+[SUCCESS] [2024-01-07 13:48:00] Great! We have enough space.
+[SUCCESS] [2024-01-07 13:48:00] Confirmed, there is more than enough space, checked: 656076920 bytes
+[INFO] [2024-01-07 13:48:00] Scanning done - found 14128 files...
+[SUCCESS] [2024-01-07 13:48:00] Backup initialized...
+[STEP] [2024-01-07 13:48:00] Initializing archiving system...
+[SUCCESS] [2024-01-07 13:48:00] Archive system initialized...
+[STEP] [2024-01-07 13:48:00] Preparing map of files...
+[SUCCESS] [2024-01-07 13:48:00] Files prepared.
+[INFO] [2024-01-07 13:48:00] Starting compression process...
+[STEP] [2024-01-07 13:48:00] Smart memory calculation...
+[INFO] [2024-01-07 13:48:00] There is 384 MBs of memory to use
+[INFO] [2024-01-07 13:48:00] WordPress memory limit: 256 MBs
+[SUCCESS] [2024-01-07 13:48:00] Setting the safe limit to 86 MB
+[INFO] [2024-01-07 13:48:00] Using PclZip module to create the backup
+[INFO] [2024-01-07 13:48:00] Legacy setting: Using default modules depending on user server
+[STEP] [2024-01-07 13:48:00] Making database backup (using v3 engine, requires at least v1.2.2 to restore)
+[INFO] [2024-01-07 13:48:00] Iterating database...
+[INFO] [2024-01-07 13:48:00] Memory usage after initialization: 32.51 MB
+[VERBOSE] [2024-01-07 13:48:00] Exporting database via zip.php
+[INFO] [2024-01-07 13:48:00] Scan found 62 tables (16291 rows), estimated total size: 25.86 MB.
+[INFO] [2024-01-07 13:48:00] Memory usage after getting table names: 32.54 MB 
+[INFO] [2024-01-07 13:48:00] Getting table recipes...
+[INFO] [2024-01-07 13:48:00] Table recipes have been exported.
+[INFO] [2024-01-07 13:48:00] Memory usage after loading recipes: 32.58 MB 
+[INFO] [2024-01-07 13:48:00] Saving recipes...
+[INFO] [2024-01-07 13:48:00] Recipes saved.
+[INFO] [2024-01-07 13:48:00] Memory usage after recipe off-load: 32.55 MB
+[INFO] [2024-01-07 13:48:00] Exporting table data...
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_actionscheduler_actions (1/62, 0.13 MB)
+[SUCCESS] [2024-01-07 13:48:00] Table export for: wpei_actionscheduler_actions finished (0.00299s)
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_actionscheduler_claims (2/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:00] Table wpei_actionscheduler_claims is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_actionscheduler_groups (3/62, 0.03 MB)
+[SUCCESS] [2024-01-07 13:48:00] Table export for: wpei_actionscheduler_groups finished (0.00228s)
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_actionscheduler_logs (4/62, 0.05 MB)
+[SUCCESS] [2024-01-07 13:48:00] Table export for: wpei_actionscheduler_logs finished (0.00351s)
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_commentmeta (5/62, 0.05 MB)
+[SUCCESS] [2024-01-07 13:48:00] Table export for: wpei_commentmeta finished (0.00225s)
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_comments (6/62, 0.11 MB)
+[SUCCESS] [2024-01-07 13:48:00] Table export for: wpei_comments finished (0.00241s)
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_e_events (7/62, 0.02 MB)
+[INFO] [2024-01-07 13:48:00] Table wpei_e_events is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_links (8/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:00] Table wpei_links is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_options (9/62, 5.08 MB)
+[SUCCESS] [2024-01-07 13:48:00] Table export for: wpei_options finished (0.11172s)
+[STEP] [2024-01-07 13:48:00] Getting data of table: wpei_postmeta (10/62, 8.80 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_postmeta finished (2.50219s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_posts (11/62, 9.17 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_posts finished (0.85471s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_css (12/62, 0.14 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_revslider_css finished (0.02890s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_css_bkp (13/62, 0.03 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_revslider_css_bkp finished (0.00392s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_layer_animations (14/62, 0.02 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_layer_animations is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_layer_animations_bkp (15/62, 0.02 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_layer_animations_bkp is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_navigations (16/62, 0.02 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_navigations is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_navigations_bkp (17/62, 0.02 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_navigations_bkp is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_sliders (18/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_sliders is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_sliders_bkp (19/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_sliders_bkp is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_slides (20/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_slides is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_slides_bkp (21/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_slides_bkp is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_static_slides (22/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_static_slides is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_revslider_static_slides_bkp (23/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_revslider_static_slides_bkp is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_term_relationships (24/62, 0.03 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_term_relationships finished (0.00294s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_term_taxonomy (25/62, 0.05 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_term_taxonomy finished (0.00257s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_termmeta (26/62, 0.05 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_termmeta finished (0.00261s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_terms (27/62, 0.05 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_terms finished (0.00284s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_usermeta (28/62, 0.05 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_usermeta finished (0.00285s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_users (29/62, 0.06 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_users finished (0.00185s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_admin_note_actions (30/62, 0.08 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_wc_admin_note_actions finished (0.00901s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_admin_notes (31/62, 0.08 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_wc_admin_notes finished (0.01212s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_category_lookup (32/62, 0.02 MB)
+[SUCCESS] [2024-01-07 13:48:03] Table export for: wpei_wc_category_lookup finished (0.00171s)
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_customer_lookup (33/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_wc_customer_lookup is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_download_log (34/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_wc_download_log is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_order_coupon_lookup (35/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_wc_order_coupon_lookup is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_order_product_lookup (36/62, 0.08 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_wc_order_product_lookup is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_order_stats (37/62, 0.06 MB)
+[INFO] [2024-01-07 13:48:03] Table wpei_wc_order_stats is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:03] Getting data of table: wpei_wc_order_tax_lookup (38/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_wc_order_tax_lookup is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wc_product_attributes_lookup (39/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_wc_product_attributes_lookup is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wc_product_download_directories (40/62, 0.03 MB)
+[SUCCESS] [2024-01-07 13:48:04] Table export for: wpei_wc_product_download_directories finished (0.00327s)
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wc_product_meta_lookup (41/62, 0.11 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_wc_product_meta_lookup is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wc_rate_limits (42/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_wc_rate_limits is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wc_reserved_stock (43/62, 0.02 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_wc_reserved_stock is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wc_tax_rate_classes (44/62, 0.03 MB)
+[SUCCESS] [2024-01-07 13:48:04] Table export for: wpei_wc_tax_rate_classes finished (0.00320s)
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wc_webhooks (45/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_wc_webhooks is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_api_keys (46/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_api_keys is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_attribute_taxonomies (47/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_attribute_taxonomies is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_downloadable_product_permissions (48/62, 0.08 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_downloadable_product_permissions is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_log (49/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_log is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_order_itemmeta (50/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_order_itemmeta is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_order_items (51/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_order_items is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_payment_tokenmeta (52/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_payment_tokenmeta is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_payment_tokens (53/62, 0.03 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_payment_tokens is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_sessions (54/62, 0.03 MB)
+[SUCCESS] [2024-01-07 13:48:04] Table export for: wpei_woocommerce_sessions finished (0.00142s)
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_shipping_zone_locations (55/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_shipping_zone_locations is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_shipping_zone_methods (56/62, 0.02 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_shipping_zone_methods is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_shipping_zones (57/62, 0.02 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_shipping_zones is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_tax_rate_locations (58/62, 0.05 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_tax_rate_locations is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_woocommerce_tax_rates (59/62, 0.08 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_woocommerce_tax_rates is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wpforms_payment_meta (60/62, 0.06 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_wpforms_payment_meta is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wpforms_payments (61/62, 0.16 MB)
+[INFO] [2024-01-07 13:48:04] Table wpei_wpforms_payments is empty, saving only recipe.
+[STEP] [2024-01-07 13:48:04] Getting data of table: wpei_wpforms_tasks_meta (62/62, 0.02 MB)
+[SUCCESS] [2024-01-07 13:48:04] Table export for: wpei_wpforms_tasks_meta finished (0.00058s)
+[INFO] [2024-01-07 13:48:04] Table data exported.
+[INFO] [2024-01-07 13:48:04] Memory usage after data export: 32.53 MB
+[INFO] [2024-01-07 13:48:04] Entire process took: 3.7269 s
+[SUCCESS] [2024-01-07 13:48:04] Database backup finished
+[STEP] [2024-01-07 13:48:04] Making archive
+[INFO] [2024-01-07 13:48:04] Compressing...
+[WARN] [2024-01-07 13:48:04] Backup will run as single-request, may be unstable...
+[STEP] [2024-01-07 13:48:04] Adding database SQL file(s) to the backup file.
+[VERBOSE] [2024-01-07 13:48:04] Database files in total found: 62
+[SUCCESS] [2024-01-07 13:48:05] Database added to the backup successfully.
+[STEP] [2024-01-07 13:48:05] Performing site files backup...
+[INFO] [2024-01-07 13:48:05] Chunks contain 1000 files.
+[INFO] [2024-01-07 13:48:07] Milestone: 1000/14128
+[INFO] [2024-01-07 13:48:09] Milestone: 2000/14128
+[INFO] [2024-01-07 13:48:10] Milestone: 3000/14128
+[INFO] [2024-01-07 13:48:12] Milestone: 4000/14128
+[INFO] [2024-01-07 13:48:14] Milestone: 5000/14128
+[INFO] [2024-01-07 13:48:15] Milestone: 6000/14128
+[INFO] [2024-01-07 13:48:17] Milestone: 7000/14128
+[INFO] [2024-01-07 13:48:18] Milestone: 8000/14128
+[INFO] [2024-01-07 13:48:19] Milestone: 9000/14128
+[INFO] [2024-01-07 13:48:21] Milestone: 10000/14128
+[INFO] [2024-01-07 13:48:24] Milestone: 11000/14128
+[INFO] [2024-01-07 13:48:27] Milestone: 12000/14128
+[INFO] [2024-01-07 13:48:36] Milestone: 13000/14128
+[INFO] [2024-01-07 13:48:45] Milestone: 14000/14128
+[INFO] [2024-01-07 13:48:46] Milestone: 14128/14128
+[SUCCESS] [2024-01-07 13:48:46] Compressed 14128 files
+[INFO] [2024-01-07 13:48:46] Archiving of 14128 files took: 45.83s
+[STEP] [2024-01-07 13:48:46] Finalizing backup
+[INFO] [2024-01-07 13:48:46] Generating manifest file and saving current live-log...
+[INFO] [2024-01-07 13:48:47] Adding manifest...
+[SUCCESS] [2024-01-07 13:48:47] Manifest file and logs added to the backup. Temporary files removed.
+[STEP] [2024-01-07 13:48:47] Closing files and archives
+[SUCCESS] [2024-01-07 13:48:47] Cleanup finished, backup complete.
+[SUCCESS] [2024-01-07 13:48:47] New backup created and its name is: BM_Backup_2024-01-07_13_47_56_AlMUhb9aG54simH8.zip
+[END-CODE] [2024-01-07 13:48:47] #001

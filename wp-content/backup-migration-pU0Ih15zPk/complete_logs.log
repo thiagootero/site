@@ -1,0 +1,718 @@
+[2024-01-07 13:47:56] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:47:56] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:47:56] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:47:56] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:00] [LOG] Creating backup 
+[2024-01-07 13:48:00] [LOG] Found 14128 files to backup.
+[2024-01-07 13:48:01] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:01] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:01] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:01] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:12] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:12] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:12] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:12] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:22] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:22] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:22] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:22] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:33] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:33] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:33] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:33] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:44] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:44] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:44] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:44] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:47] [LOG] New backup created and its name is: BM_Backup_2024-01-07_13_47_56_AlMUhb9aG54simH8.zip
+[2024-01-07 13:48:49] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:49] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:49] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:49] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:51] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:51] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:51] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:51] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:51] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:51] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:51] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:51] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:52] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:52] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:52] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:52] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:48:54] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:48:54] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:48:54] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:48:54] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:49:05] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:49:05] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:49:05] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:49:05] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:49:16] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:49:16] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:49:16] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:49:16] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:49:27] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:49:27] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:49:27] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:49:27] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:49:37] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:49:37] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:49:37] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:49:37] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:49:48] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:49:48] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:49:48] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:49:48] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:50:02] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:50:02] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:50:02] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:50:02] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:50:18] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:50:18] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:50:18] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:50:18] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:50:37] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:50:37] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:50:37] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:50:37] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:50:55] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:50:55] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:50:55] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:50:55] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:51:13] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:51:13] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:51:13] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:51:13] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:51:30] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:51:30] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:51:30] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:51:30] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:51:48] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:51:48] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:51:48] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:51:48] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:52:07] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:52:07] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:52:07] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:52:07] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:52:25] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:52:25] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:52:25] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:52:25] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:52:42] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:52:42] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:52:42] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:52:42] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:53:03] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:53:03] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:53:03] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:53:03] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:53:20] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:53:20] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:53:20] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:53:20] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:53:35] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:53:35] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:53:35] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:53:35] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:53:52] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:53:52] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:53:52] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:53:52] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:54:10] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:54:10] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:54:10] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:54:10] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:54:23] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:54:23] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:54:23] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:54:23] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:54:33] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:54:33] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:54:33] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:54:33] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:54:44] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:54:44] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:54:44] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:54:44] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:54:55] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:54:55] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:54:55] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:54:55] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:55:06] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:55:06] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:55:06] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:55:06] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:55:17] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:55:17] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:55:17] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:55:17] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:55:38] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:55:38] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:55:38] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:55:38] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:55:49] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:55:49] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:55:49] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:55:49] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:56:01] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:56:01] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:56:01] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:56:01] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:56:11] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:56:11] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:56:11] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:56:11] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:56:22] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:56:22] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:56:22] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:56:22] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:56:33] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:56:33] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:56:33] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:56:33] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:56:45] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:56:45] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:56:45] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:56:45] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:57:06] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:57:06] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:57:06] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:57:06] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:57:16] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:57:16] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:57:16] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:57:16] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:57:28] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:57:28] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:57:28] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:57:28] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:57:48] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:57:48] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:57:48] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:57:48] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:57:59] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:57:59] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:57:59] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:57:59] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:58:10] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:58:10] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:58:10] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:58:10] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:58:21] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:58:21] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:58:21] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:58:21] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:58:32] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:58:32] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:58:32] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:58:32] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:58:43] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:58:43] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:58:43] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:58:43] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:58:54] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:58:54] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:58:54] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:58:54] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:59:05] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:59:05] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:59:05] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:59:05] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:59:16] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:59:16] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:59:16] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:59:16] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:59:28] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:59:28] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:59:28] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:59:28] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:59:39] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:59:39] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:59:39] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:59:39] [ERROR] Error handler: init#01|16384
+[2024-01-07 13:59:49] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 13:59:49] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 13:59:49] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 13:59:49] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:00:01] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:00:01] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:00:01] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:00:01] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:00:11] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:00:11] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:00:11] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:00:11] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:00:23] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:00:23] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:00:23] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:00:23] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:00:33] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:00:33] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:00:33] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:00:33] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:00:45] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:00:45] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:00:45] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:00:45] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:00:56] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:00:56] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:00:56] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:00:56] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:01:06] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:01:06] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:01:06] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:01:06] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:01:17] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:01:17] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:01:17] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:01:17] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:01:29] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:01:29] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:01:29] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:01:29] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:01:39] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:01:39] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:01:39] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:01:39] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:01:50] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:01:50] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:01:50] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:01:50] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:02:02] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:02:02] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:02:02] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:02:02] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:02:14] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:02:14] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:02:14] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:02:14] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:02:24] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:02:24] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:02:24] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:02:24] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:02:35] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:02:35] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:02:35] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:02:35] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:02:47] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:02:47] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:02:47] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:02:47] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:02:57] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:02:57] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:02:57] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:02:57] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:03:09] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:03:09] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:03:09] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:03:09] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:03:19] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:03:19] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:03:19] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:03:19] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:03:40] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:03:40] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:03:40] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:03:40] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:03:52] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:03:52] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:03:52] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:03:52] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:04:03] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:04:03] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:04:03] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:04:03] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:04:14] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:04:14] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:04:14] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:04:14] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:04:25] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:04:25] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:04:25] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:04:25] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:04:36] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:04:36] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:04:36] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:04:36] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:04:47] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:04:47] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:04:47] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:04:47] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:04:59] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:04:59] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:04:59] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:04:59] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:05:09] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:05:09] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:05:09] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:05:09] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:05:20] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:05:20] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:05:20] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:05:20] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:05:31] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:05:31] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:05:31] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:05:31] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:05:42] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:05:42] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:05:42] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:05:42] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:06:03] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:06:03] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:06:03] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:06:03] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:06:14] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:06:14] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:06:14] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:06:14] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:06:25] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:06:25] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:06:25] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:06:25] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:06:36] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:06:36] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:06:36] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:06:36] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:06:47] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:06:47] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:06:47] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:06:47] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:06:58] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:06:58] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:06:58] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:06:58] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:07:09] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:07:09] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:07:09] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:07:09] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:07:20] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:07:20] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:07:20] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:07:20] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:07:31] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:07:31] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:07:31] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:07:31] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:07:42] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:07:42] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:07:42] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:07:42] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:07:54] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:07:54] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:07:54] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:07:54] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:08:05] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:08:05] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:08:05] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:08:05] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:08:16] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:08:16] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:08:16] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:08:16] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:08:27] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:08:27] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:08:27] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:08:27] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:08:38] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:08:38] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:08:38] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:08:38] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:08:49] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:08:49] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:08:49] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:08:49] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:09:01] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:09:01] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:09:01] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:09:01] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:09:11] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:09:11] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:09:11] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:09:11] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:09:23] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:09:23] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:09:23] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:09:23] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:09:33] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:09:33] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:09:33] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:09:33] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:09:44] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:09:44] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:09:44] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:09:44] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:09:56] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:09:56] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:09:56] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:09:56] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:10:06] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:10:06] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:10:06] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:10:06] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:10:17] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:10:17] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:10:17] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:10:17] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:10:28] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:10:28] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:10:28] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:10:28] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:10:40] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:10:40] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:10:40] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:10:40] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:10:51] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:10:51] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:10:51] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:10:51] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:11:02] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:11:02] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:11:02] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:11:02] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:11:13] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:11:13] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:11:13] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:11:13] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:11:25] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:11:25] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:11:25] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:11:25] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:11:36] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:11:36] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:11:36] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:11:36] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:11:46] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:11:46] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:11:46] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:11:46] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:11:58] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:11:58] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:11:58] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:11:58] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:12:09] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:12:09] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:12:09] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:12:09] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:12:20] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:12:20] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:12:20] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:12:20] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:12:30] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:12:30] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:12:30] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:12:30] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:12:42] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:12:42] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:12:42] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:12:42] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:12:53] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:12:53] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:12:53] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:12:53] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:13:03] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:13:03] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:13:03] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:13:03] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:13:15] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:13:15] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:13:15] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:13:15] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:13:27] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:13:27] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:13:27] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:13:27] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:13:38] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:13:38] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:13:38] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:13:38] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:13:49] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:13:49] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:13:49] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:13:49] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:14:01] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:14:01] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:14:01] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:14:01] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:14:11] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:14:11] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:14:11] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:14:11] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:14:22] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:14:22] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:14:22] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:14:22] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:14:43] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:14:43] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:14:43] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:14:43] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:14:54] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:14:54] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:14:54] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:14:54] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:15:06] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:15:06] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:15:06] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:15:06] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:15:17] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:15:17] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:15:17] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:15:17] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:15:28] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:15:28] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:15:28] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:15:28] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:15:39] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:15:39] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:15:39] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:15:39] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:15:50] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:15:50] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:15:50] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:15:50] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:16:01] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:16:01] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:16:01] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:16:01] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:16:12] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:16:12] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:16:12] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:16:12] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:16:22] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:16:22] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:16:22] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:16:22] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:16:34] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:16:34] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:16:34] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:16:34] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:16:44] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:16:44] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:16:44] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:16:44] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:16:56] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:16:56] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:16:56] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:16:56] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:17:07] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:17:07] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:17:07] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:17:07] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:17:18] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:17:18] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:17:18] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:17:18] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:17:30] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:17:30] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:17:30] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:17:30] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:17:41] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:17:41] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:17:41] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:17:41] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:17:52] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:17:52] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:17:52] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:17:52] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:18:04] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:18:04] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:18:04] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:18:04] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:18:16] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:18:16] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:18:16] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:18:16] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:18:36] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:18:36] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:18:36] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:18:36] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:18:47] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:18:47] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:18:47] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:18:47] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:18:59] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:18:59] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:18:59] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:18:59] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:19:10] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:19:10] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:19:10] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:19:10] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:19:20] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:19:20] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:19:20] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:19:20] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:19:31] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:19:31] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:19:31] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:19:31] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:19:42] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:19:42] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:19:42] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:19:42] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:19:54] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:19:54] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:19:54] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:19:54] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:20:04] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:20:04] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:20:04] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:20:04] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:20:15] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:20:15] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:20:15] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:20:15] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:20:26] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:20:26] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:20:26] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:20:26] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:20:38] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:20:38] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:20:38] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:20:38] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:20:48] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:20:48] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:20:48] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:20:48] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:21:00] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:21:00] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:21:00] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:21:00] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:21:10] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:21:10] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:21:10] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:21:10] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:21:21] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:21:21] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:21:21] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:21:21] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:21:32] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:21:32] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:21:32] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:21:32] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:35:47] [ERROR] Front End Ajax Error START
+[2024-01-07 14:35:47] [ERROR] call = is-running-backup
+[2024-01-07 14:35:47] [ERROR] 0_readyState = 0
+[2024-01-07 14:35:47] [ERROR] 0_status = 0
+[2024-01-07 14:35:47] [ERROR] 0_statusText = error
+[2024-01-07 14:35:47] [ERROR] 1_x = is-running-backup
+[2024-01-07 14:35:47] [ERROR] 2_action = backup_migration
+[2024-01-07 14:35:47] [ERROR] 2_token = bmi
+[2024-01-07 14:35:47] [ERROR] 2_nonce = 12669827c4
+[2024-01-07 14:35:47] [ERROR] 2_f = is-running-backup
+[2024-01-07 14:35:47] [ERROR] Front End Ajax Error END
+[2024-01-07 14:35:47] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:35:47] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:35:47] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:35:47] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:35:52] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:35:52] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:35:52] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:35:52] [ERROR] Error handler: init#01|16384
+[2024-01-07 14:36:03] [ERROR] There was an error before request shutdown (but it was not logged to backup/restore log)
+[2024-01-07 14:36:03] [ERROR] Error message: The PSR-0 `Requests_...` class names in the Requests library are deprecated. Switch to the PSR-4 `WpOrg\Requests\...` class names at your earliest convenience.
+[2024-01-07 14:36:03] [ERROR] Error file/line: /home2/semen712/public_html/v2/wp-includes/Requests/src/Autoload.php|171
+[2024-01-07 14:36:03] [ERROR] Error handler: init#01|16384
