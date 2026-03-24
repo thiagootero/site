@@ -1,0 +1,13 @@
+//fix elementer new
+.thim_header_default.elementor-page header.site-header .top-sidebar {
+	padding: 10px 30px 10px 12px;
+}
+
+.has-bg .thim-gallery-box {
+	padding-bottom: 130px;
+}
+
+.elementor-widget-thim-gallery-box .thim-gallery-box .gallery-wrapper .grid .grid-item:nth-child(2) {
+	left: 210px !important;
+	top: 0 !important;
+}

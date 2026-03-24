@@ -1,0 +1,38 @@
+<wpml-config>
+    <admin-texts>
+        <key name="theme_mods_charitywp">
+            <key name="thim_404_content"/>
+            <key name="thim_copyright_text"/>
+            <key name="404_content"/>
+            <key name="copyright_text"/>
+            <key name="logo"/>
+            <key name="sticky_logo"/>
+            <key name="mobile_logo"/>
+        </key>
+    </admin-texts>
+    <custom-fields>
+        <custom-field action="copy">quantity</custom-field>
+        <custom-field action="translate">custom-title</custom-field>
+        <custom-field action="copy">weight</custom-field>
+        <custom-field action="translate">custom-description</custom-field>
+        <custom-field action="ignore">date-added</custom-field>
+    </custom-fields>
+    <custom-types>
+        <custom-types>
+        <custom-type translate="1">project</custom-type>
+        <custom-type translate="1">service</custom-type>
+        <custom-type translate="1">staff</custom-type>
+        <custom-type translate="1">testimonial</custom-type>
+        <custom-type translate="0">slide</custom-type>
+        <custom-type translate="0">view</custom-type>
+        <custom-type translate="0">gallery</custom-type>
+        <custom-type translate="0">video</custom-type>        
+    </custom-types>
+    </custom-types>    
+    <taxonomies>
+        <taxonomy translate="1">prj-category</taxonomy>
+        <taxonomy translate="0">media-tags</taxonomy>
+    </taxonomies>     
+</wpml-config>
+
+

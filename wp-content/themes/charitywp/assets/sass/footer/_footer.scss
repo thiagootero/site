@@ -1,0 +1,141 @@
+footer{
+    .widget-title{
+		font-size: 18px;
+	    color: #FFF;
+	    font-weight: bold;
+	    line-height: 1;
+	    margin-bottom: 25px;
+	}	
+	ul{
+		margin: 0;
+    	padding: 0;
+		li{
+			list-style: none;
+    		line-height: 40px;
+			color: var(--thim-footer-color);
+		}
+	}
+	hr {
+		border-top: 1px solid rgba(255,255,255,0.2);
+		margin-top: 10px;
+		margin-bottom: 10px;
+	}
+	.widget{
+		.thim-button.style3:hover {
+		    color: #FFF;
+		}
+	}
+	.fa{
+		font-weight: 600;
+	}
+	.tps-copyright-left{
+		.text-copyright{
+			color: var(--to-top-text-color);
+			opacity: 0.6;
+			a{
+				color: var(--to-top-text-color) !important;
+			}
+			
+		}
+	}
+	.tps-copyright-right{
+		ul{
+			li{
+				a{
+					color: var(--to-top-text-color);
+					opacity: 0.6;
+				}
+			}
+		}
+	}
+	.tps-copyright-home9{
+		.text-copyright{
+			color: #d4c8af;
+			a{
+				color: #fff !important;
+				position: relative;
+				text-decoration: underline;
+				// &::before{
+				// 	position: absolute;
+				// 	content: '';
+				// 	left: 0;
+				// 	bottom: -3px;
+				// 	width: 100%;
+				// 	height: 1px;
+				// 	background: #fff;
+				// }
+			}
+		}
+	}
+	.text-copyright{
+		line-height: 40px;
+		@media(max-width:767px){
+			text-align: center;
+		}
+		a{
+			color: var(--thim-footer-color) !important;
+			&:hover{
+				color: var(--thim-body-primary-color) !important;
+			}
+		}
+	}
+
+
+	.thim-social{
+		line-height: 1;
+		ul{
+			li{
+				a{
+					width: 48px;
+					height: 48px;
+					line-height: 48px;
+					&:hover{
+						background: var(--thim-body-primary-color);
+						border-color: var(--thim-body-primary-color);
+						i{
+							color: #fff !important;
+						}
+					}
+					i{
+						color: var(--thim-footer-color);
+						font-size: 18px;
+					}
+				}
+			}
+		}
+	}
+}
+
+#footer-bottom{
+	position: fixed;
+	z-index: -1;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+.tps-social-footer-home9{
+	.thim-social{
+		@media(max-width:767px){
+			text-align: center;
+		}
+		ul{
+			li{
+				a{
+					border: 2px solid transparent;
+					background: rgba(255,255,255,0.1);
+					i{
+						color: #fff;
+					}
+					&:hover{
+						background: #fff;
+						border: 2px solid transparent;
+						i{
+							color: #1f7f53 !important;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+

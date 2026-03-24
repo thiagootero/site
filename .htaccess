@@ -1,0 +1,76 @@
+RewriteEngine on
+
+RewriteCond %{HTTP_HOST} ^sementesdovale\.org$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.sementesdovale\.org$
+RewriteRule ^censo$ "https://bit.ly/sementes-vale-censo-PEC" [R=301,L]
+
+RewriteRule ^ninja$ "https://www.turtlediary.com/game/typing-ninja.html" [R=301,L]
+RewriteRule ^ditado$ "https://www.escolagames.com.br/jogos/ditado/" [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^sementesdovale\.org$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.sementesdovale\.org$
+RewriteRule ^jogos$ "https://jogoseducativos.hvirtua.com/Pre-Escolar" [R=301,L]
+
+RewriteCond %{HTTP_HOST} ^sementesdovale\.org$ [OR]
+RewriteCond %{HTTP_HOST} ^www\.sementesdovale\.org$
+RewriteRule ^pesquisa$ "https://docs.google.com/forms/u/5/d/e/1FAIpQLSfVheCWnt95d2ZK_lAnC-6UWrCeeRgzEFc0sLBEvVjerHhiWw/viewform?usp=send_form" [R=301,L]
+
+RewriteRule ^teste1$ "https://take.quiz-maker.com/QUYHCFF7B" [R=301,L]
+RewriteRule ^teste2$ "https://blog.runrun.it/teste-disc-que-estilo-de-profissional-e-voce/" [R=301,L]
+RewriteRule ^edital-pedagogo$ "https://docs.google.com/forms/u/3/d/e/1FAIpQLSdQ3j_nukUZdoKrY9FEvZ9ikI29lNiuiPthjmT98Cc70S8LCA/viewform" [R=301,L]
+
+# BEGIN cPanel-generated php ini directives, do not edit
+<IfModule php7_module>
+   php_flag display_errors Off
+   php_value max_execution_time 300
+   php_value max_input_time 300
+   php_value max_input_vars 1000
+   php_value memory_limit 256M
+   php_value post_max_size 516M
+   php_value session.gc_maxlifetime 1440
+   php_value session.save_path "/var/cpanel/php/sessions/ea-php74"
+   php_value upload_max_filesize 512M
+   php_flag zlib.output_compression Off
+</IfModule>
+<IfModule lsapi_module>
+   php_flag display_errors Off
+   php_value max_execution_time 300
+   php_value max_input_time 300
+   php_value max_input_vars 1000
+   php_value memory_limit 256M
+   php_value post_max_size 516M
+   php_value session.gc_maxlifetime 1440
+   php_value session.save_path "/var/cpanel/php/sessions/ea-php74"
+   php_value upload_max_filesize 512M
+   php_flag zlib.output_compression Off
+</IfModule>
+# END cPanel-generated php ini directives, do not edit
+
+# php -- BEGIN cPanel-generated handler, do not edit
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php74___lsphp .php .php7 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
+
+# BEGIN WordPress
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /index.php [L]
+</IfModule>
+# END WordPress
+
+# Backup Migration START
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule .* - [E=noabort:1]
+    RewriteRule .* - [E=noconntimeout:1]
+</IfModule>
+<IfModule mod_env>
+    SetEnv noabort 1
+</IfModule>
+# Backup Migration END
